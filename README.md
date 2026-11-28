@@ -1,41 +1,41 @@
-# TD View — TradingView-Style Desktop Charting Studio
+# TD View — Browser Charting Workspace
 
-An independent Electron desktop charting project with a TradingView-inspired dark workspace, multi-market charts, drawing tools, Bar Replay, a local Pine Script v5 editor/transpiler, paper trading, alerts and strategy testing.
+TD View is an independent, TradingView-inspired charting project. The repository includes a browser-based charting interface and an Electron desktop application.
 
-> **Project type:** Electron desktop application. This repository is not the TradingView product and is not affiliated with TradingView. The browser link below is a project landing page; the full application currently runs as a desktop app.
+## Open the website
 
-## Quick links
+**[Launch TD View](https://premsai841.github.io/TD-view/)**
 
-- **[Open project website](https://premsai841.github.io/TD-view/)**
-- **[View source code](https://github.com/premsai841/TD-view)**
-- **[Download repository ZIP](https://github.com/premsai841/TD-view/archive/refs/heads/main.zip)**
+The GitHub Pages website loads the browser version directly. No desktop installation is required.
 
-## Features
+## Browser app
 
-- Dark chart workspace with symbol search, timeframes and multiple chart styles
-- Drawing tools: trend lines, horizontal/vertical lines, Fibonacci, rectangles, brush, text and position tools
-- Bar Replay with playback controls and speed options
-- Pine Script v5 editor/transpiler with a supported subset of common functions
-- Custom script manager and local settings
-- Paper-trading and strategy-testing interfaces
-- Alerts, watchlist, object tree and data window
-- Market data integrations and fallback behavior described in the application
+The homepage is the supplied XAUUSD charting interface, including:
 
-## Requirements
+- Multi-market symbol search and chart timeframes
+- Candlestick and alternative chart styles
+- Drawing tools and chart overlays
+- Bar Replay controls
+- Pine Script editor interface and built-in templates
+- Strategy tester and paper-trading panels
+- Watchlist, alerts, settings and data-provider configuration
 
-- Node.js 18 or newer
-- Windows, macOS or Linux
+Market data availability depends on the selected provider, network access and any API key you configure. The interface may use simulated/fallback data when a live provider is unavailable. Paper trading is simulated; it does not place real broker orders.
 
-## Run locally
+## Desktop application
 
-Clone or download the repository, extract it, and open a terminal in the folder containing `package.json`:
+The repository also contains the Electron desktop application and its native integrations.
+
+### Run locally
+
+Requirements: Node.js 18 or newer.
 
 ```bash
 npm install
 npm start
 ```
 
-## Build installers
+### Build installers
 
 ```bash
 npm run build:win
@@ -45,49 +45,20 @@ npm run build:linux
 
 Installers are generated in `dist/`.
 
-## Keyboard shortcuts
+## Quick links
 
-| Shortcut | Action |
-|---|---|
-| `Ctrl/Cmd + K` | Symbol search |
-| `/` | Indicators and custom scripts |
-| `Alt + R` | Toggle Bar Replay |
-| `Alt + P` | Toggle Pine Editor |
-| `Space` | Play/pause during replay |
-| `→` | Step forward during replay |
-| `Ctrl/Cmd + Z` | Undo drawing |
-| `Ctrl/Cmd + Y` | Redo drawing |
-
-## Project structure
-
-```text
-TD-view/
-├── main.js
-├── preload.js
-├── package.json
-├── Start_Windows.bat
-├── Start_Mac.command
-├── start_linux.sh
-└── src/
-    ├── index.html
-    ├── app.js
-    ├── styles.css
-    ├── data-feeds.js
-    ├── drawing-engine.js
-    └── pine-engine.js
-```
+- [Open TD View website](https://premsai841.github.io/TD-view/)
+- [GitHub repository](https://github.com/premsai841/TD-view)
+- [Download repository ZIP](https://github.com/premsai841/TD-view/archive/refs/heads/main.zip)
 
 ## Important notes
 
-- TD View is an independent, TradingView-inspired project. TradingView is a trademark of its respective owner.
-- It is not a 1:1 replacement for TradingView and does not provide TradingView accounts, paid features, broker access or guaranteed exchange-grade market data.
-- Data availability and functionality depend on upstream providers, network access and any optional API keys configured by the user.
-- The GitHub Pages site is a lightweight project homepage. Electron-only capabilities (local persistence, the desktop network proxy and native PNG saving) require the desktop application.
+- TD View is an independent project inspired by common charting-workspace conventions. It is not the TradingView product and is not affiliated with TradingView.
+- TradingView is a trademark of its respective owner.
+- Market data may be delayed, simulated, incomplete or unavailable depending on the provider and configuration. Do not rely on this project as the sole source for financial decisions.
+- The paper-trading panel is for simulation only and does not connect to a live brokerage account.
+- No open-source license has been added. Unless a license is added, all rights are reserved by the copyright holder.
 
 ## Contributing
 
-Bug reports and focused pull requests are welcome. Include reproduction steps, operating system and Node.js version when reporting an issue.
-
-## License
-
-No open-source license has been added. Unless a license is added, all rights are reserved by the copyright holder. Do not assume permission to redistribute or modify this project.
+Bug reports and focused pull requests are welcome. Include reproduction steps, browser or operating system, and relevant console errors.
